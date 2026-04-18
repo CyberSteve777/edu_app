@@ -1,0 +1,14 @@
+class: StoredFile
+table: stored_file
+fields:
+  storageKey: String
+  originalName: String
+  mimeType: String
+  sizeBytes: int
+  ownerUserIdentifier: String?
+  relatedCourseId: int?
+  fileKind: String
+indexes:
+  stored_file_storage_key_uidx:
+    fields: storageKey
+    unique: true

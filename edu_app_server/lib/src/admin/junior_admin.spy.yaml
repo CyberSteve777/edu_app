@@ -1,0 +1,9 @@
+class: JuniorAdmin
+table: junior_admin
+fields:
+  username: String
+  passwordHash: String
+indexes:
+  junior_admin_username_uidx:
+    fields: username
+    unique: true

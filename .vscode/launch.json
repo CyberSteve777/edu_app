@@ -1,0 +1,38 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "edu_app_flutter",
+            "cwd": "${workspaceFolder}/edu_app_flutter",
+            "request": "launch",
+            "type": "dart",
+            "program": "lib/main.dart"
+        },
+        {
+            "name": "edu_app_server",
+            "cwd": "${workspaceFolder}/edu_app_server",
+            "request": "launch",
+            "type": "dart",
+            "preLaunchTask": "docker_compose_up",
+            "program": "bin/main.dart",
+            "env": {
+                "SERVERPOD_PASSWORD_database": "mLOhQJ1YzI3Knh8g6130B38puBpx2t65"
+            },
+            "args": [
+                "--apply-migrations"
+            ]
+        }
+    ],
+    "compounds": [
+        {
+            "name": "edu_app (full stack)",
+            "configurations": [
+                "edu_app_server",
+                "edu_app_flutter"
+            ],
+            "presentation": {
+                "order": 1
+            }
+        }
+    ]
+}

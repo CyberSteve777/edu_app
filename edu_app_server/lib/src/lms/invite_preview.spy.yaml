@@ -1,0 +1,9 @@
+class: InvitePreview
+fields:
+  valid: bool
+  surname: String?
+  name: String?
+  patronymic: String?
+  intendedRole: String?
+  statusText: String?
+  registeredEmail: String?

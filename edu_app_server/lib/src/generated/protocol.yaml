@@ -1,0 +1,29 @@
+emailIdp:
+  - login:
+  - startRegistration:
+  - verifyRegistrationCode:
+  - finishRegistration:
+  - startPasswordReset:
+  - verifyPasswordResetCode:
+  - finishPasswordReset:
+  - hasAccount:
+jwtRefresh:
+  - refreshAccessToken:
+invite:
+  - validateInviteCode:
+lms:
+  - getMyAppUserProfile:
+  - getMyProfileAvatarDataUrl:
+  - claimInvite:
+  - updateMyTheme:
+  - updateMyAvatarBase64:
+  - getUserAbout:
+  - getStudentProfile:
+  - getCourses:
+  - getCourseById:
+  - getLearningMaterials:
+  - getCourseQuizzes:
+  - saveLearningMaterial:
+  - deleteLearningMaterial:
+  - saveCourseQuiz:
+  - deleteCourseQuiz:

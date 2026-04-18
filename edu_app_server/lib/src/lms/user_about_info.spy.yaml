@@ -1,0 +1,9 @@
+class: UserAboutInfo
+fields:
+  surname: String?
+  name: String?
+  patronymic: String?
+  statusText: String?
+  accountEmail: String?
+  coursesAsStudent: List<CourseInfo>
+  coursesAsTeacher: List<CourseInfo>

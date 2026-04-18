@@ -1,0 +1,14 @@
+class: RegistrationInvite
+table: registration_invite
+fields:
+  inviteCode: String
+  surname: String
+  name: String
+  patronymic: String
+  intendedRole: String
+  statusText: String?
+  registeredEmail: String
+indexes:
+  registration_invite_code_uidx:
+    fields: inviteCode
+    unique: true

@@ -1,0 +1,10 @@
+class: StudentProfile
+table: student_profile
+fields:
+  userIdentifier: String
+  fio: String
+  groupName: String
+  studentId: String
+  program: String
+  courseYear: int
+  avgGrade5: double

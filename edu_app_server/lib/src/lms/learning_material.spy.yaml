@@ -1,0 +1,10 @@
+class: LearningMaterial
+table: learning_material
+fields:
+  courseId: int
+  title: String
+  body: String
+  sortIndex: int
+indexes:
+  learning_material_course_sort_idx:
+    fields: courseId, sortIndex

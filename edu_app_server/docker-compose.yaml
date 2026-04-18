@@ -1,0 +1,44 @@
+services:
+  # Development services
+  postgres:
+    image: pgvector/pgvector:pg16
+    ports:
+      - "8090:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: edu_app
+      POSTGRES_PASSWORD: "mLOhQJ1YzI3Knh8g6130B38puBpx2t65"
+    volumes:
+      - edu_app_data:/var/lib/postgresql/data
+
+  redis:
+    image: redis:6.2.6
+    ports:
+      - "8091:6379"
+    command: redis-server --requirepass "zmHoB069bW_U1oDs14pOeFLLubCMEKVr"
+    environment:
+      - REDIS_REPLICATION_MODE=master
+
+  # Test services
+  postgres_test:
+    image: pgvector/pgvector:pg16
+    ports:
+      - "9090:5432"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: edu_app_test
+      POSTGRES_PASSWORD: "mVYJ65ZgrTGqGPADnD8hk652LxUETPM0"
+    volumes:
+      - edu_app_test_data:/var/lib/postgresql/data
+
+  redis_test:
+    image: redis:6.2.6
+    ports:
+      - "9091:6379"
+    command: redis-server --requirepass "NZxvTtJM8yRoYFa1yH7d_BkTTGN4Nb-J"
+    environment:
+      - REDIS_REPLICATION_MODE=master
+
+volumes:
+  edu_app_data:
+  edu_app_test_data:

@@ -1,0 +1,10 @@
+class: Student
+table: students
+fields:
+  userIdentifier: String
+  groupId: int?
+  statusText: String?
+indexes:
+  students_user_uidx:
+    fields: userIdentifier
+    unique: true

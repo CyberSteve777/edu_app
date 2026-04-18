@@ -1,0 +1,9 @@
+class: CourseStudent
+table: course_student
+fields:
+  studentId: int, relation(parent=students, onDelete=Cascade)
+  courseId: int, relation(parent=course_info, onDelete=Cascade)
+indexes:
+  course_student_student_course_uidx:
+    fields: studentId, courseId
+    unique: true

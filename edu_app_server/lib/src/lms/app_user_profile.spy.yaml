@@ -1,0 +1,15 @@
+class: AppUserProfile
+table: app_user_profile
+fields:
+  userIdentifier: String
+  role: String
+  surname: String?
+  name: String?
+  patronymic: String?
+  themePreference: String?
+  avatarStorageKey: String?
+  accountEmail: String?
+indexes:
+  app_user_profile_user_identifier_uidx:
+    fields: userIdentifier
+    unique: true

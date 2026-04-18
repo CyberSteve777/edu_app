@@ -1,0 +1,13 @@
+class: CourseInfo
+table: course_info
+fields:
+  code: String
+  name: String
+  description: String
+  semester: String
+  teacher: String
+  schedule: String
+  room: String
+  credits: int
+  imageUrl: String
+  progress: double

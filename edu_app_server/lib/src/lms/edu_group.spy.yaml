@@ -1,0 +1,5 @@
+class: EduGroup
+table: edu_groups
+fields:
+  name: String
+  starostaStudentId: int?, relation(parent=students, onDelete=SetNull)

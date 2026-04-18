@@ -1,0 +1,9 @@
+class: Teacher
+table: teachers
+fields:
+  userIdentifier: String
+  statusText: String?
+indexes:
+  teachers_user_uidx:
+    fields: userIdentifier
+    unique: true

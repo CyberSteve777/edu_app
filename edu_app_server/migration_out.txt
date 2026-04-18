@@ -1,0 +1,7 @@
+﻿таЛ Creating migration...
+
+WARNING: Migration Warnings:
+ тАв Column "avatarUrl" of table "app_user_profile" will be dropped.
+Migration aborted. Use --force to ignore warnings.
+[2K
+тЬЧ Creating migration (0.5s)

@@ -1,0 +1,11 @@
+class: CourseQuiz
+table: course_quiz
+fields:
+  courseId: int
+  title: String
+  description: String
+  body: String
+  sortIndex: int
+indexes:
+  course_quiz_course_sort_idx:
+    fields: courseId, sortIndex

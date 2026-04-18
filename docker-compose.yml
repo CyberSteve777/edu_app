@@ -1,0 +1,20 @@
+# PostgreSQL with a dedicated volume for binary files used by the app (mounted
+# inside the DB container at /var/lib/postgresql/edu_files). Mount the same host
+# path into the Serverpod container as EduFilesStoragePath (see passwords.yaml).
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: edu_app
+    ports:
+      - '5432:5432'
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - edu_files:/var/lib/postgresql/edu_files
+
+volumes:
+  pgdata:
+  edu_files:
